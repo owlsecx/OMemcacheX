@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OMemcacheX
+Comment=Memcached & Varnish Cache configuration hardening auditor
+Exec=OMemcacheX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=OMemcacheX;owlsec;security;memcached;varnish;vcl;cache;hardening;sasl;udp;amplification;
+StartupNotify=true

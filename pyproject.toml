@@ -8,7 +8,7 @@ version = "1.0"
 description = "Memcached & Varnish cache hardening auditor — stdlib parsers read memcached.conf/sysconfig/systemd units/stats and Varnish varnishd options/units and VCL (with brace matching), then rules covering Memcached exposure/UDP amplification, SASL, TLS, privilege and resource limits and dangerous commands; Varnish admin-CLI binding, secret strength and jail; and VCL ACLs, cache poisoning, sensitive headers and risky code, mapped to CWE + MITRE ATT&CK with file:line evidence, a score/grade and TXT/MD/JSON/CSV/SARIF export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["memcached", "varnish", "vcl", "cache", "sasl", "udp-amplification", "hardening", "cwe", "mitre", "audit", "sarif", "owlsec"]
 classifiers = [
